@@ -8,7 +8,8 @@
         "CODEOWNERS",
         ".github/CODEOWNERS",
         "docs/CODEOWNERS",
-        "**/*.tf"
+        "**/*.tf",
+        ".github/**"
       ]
     }
   }
