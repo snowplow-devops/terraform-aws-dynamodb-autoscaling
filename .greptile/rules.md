@@ -23,4 +23,4 @@
 ## Conventions
 
 - Each release adds a `CHANGELOG` entry at the top. Breaking changes need at least a minor version bump.
-- The README inputs, outputs and module version tables must match the `.tf` files.
+- The generated README tables (requirements, providers, modules, resources, inputs and outputs) must match the `.tf` files.
