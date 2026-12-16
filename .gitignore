@@ -33,3 +33,6 @@ override.tf.json
 
 /.idea/
 .DS_Store
+
+# Greptile config must be tracked
+!.greptile/config.json

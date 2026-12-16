@@ -1,0 +1,15 @@
+{
+  "autoApprove": {
+    "enabled": true,
+    "riskCeiling": "medium",
+    "filters": {
+      "excludePaths": [
+        ".greptile/**",
+        "CODEOWNERS",
+        ".github/CODEOWNERS",
+        "docs/CODEOWNERS",
+        "**/*.tf"
+      ]
+    }
+  }
+}
