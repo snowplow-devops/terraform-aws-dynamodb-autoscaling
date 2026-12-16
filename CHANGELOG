@@ -1,3 +1,7 @@
+Version 0.2.4 (2026-12-16)
+--------------------------
+Add Greptile change management config
+
 Version 0.2.3 (2026-12-15)
 --------------------------
 Restrict CI triggers to main and pull requests, and set read-only token permissions
